@@ -1,0 +1,97 @@
+{
+  "name": "BusinessProfile",
+  "type": "object",
+  "properties": {
+    "business_name": {
+      "type": "string",
+      "description": "Name of the business or individual"
+    },
+    "role": {
+      "type": "string",
+      "enum": [
+        "seller",
+        "buyer",
+        "investor",
+        "contractor",
+        "producer",
+        "manufacturer"
+      ],
+      "description": "Primary business role"
+    },
+    "industry": {
+      "type": "string",
+      "enum": [
+        "technology",
+        "healthcare",
+        "finance",
+        "real_estate",
+        "manufacturing",
+        "retail",
+        "food_beverage",
+        "construction",
+        "education",
+        "energy",
+        "transportation",
+        "media",
+        "consulting",
+        "agriculture",
+        "other"
+      ],
+      "description": "Industry sector"
+    },
+    "description": {
+      "type": "string",
+      "description": "Detailed description of the business and what they offer or seek"
+    },
+    "looking_for": {
+      "type": "string",
+      "description": "What the user is looking for in a match"
+    },
+    "location": {
+      "type": "string",
+      "description": "City or region"
+    },
+    "budget_range": {
+      "type": "string",
+      "enum": [
+        "under_10k",
+        "10k_50k",
+        "50k_100k",
+        "100k_500k",
+        "500k_1m",
+        "over_1m"
+      ],
+      "description": "Budget or investment range"
+    },
+    "experience_years": {
+      "type": "number",
+      "description": "Years of experience in the industry"
+    },
+    "website": {
+      "type": "string",
+      "description": "Website URL"
+    },
+    "avatar_url": {
+      "type": "string",
+      "description": "Profile image URL"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Keywords describing specialties"
+    },
+    "is_verified": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "business_name",
+    "role",
+    "industry",
+    "description",
+    "looking_for"
+  ]
+}

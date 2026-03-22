@@ -1,0 +1,33 @@
+{
+  "name": "Message",
+  "type": "object",
+  "properties": {
+    "connection_id": {
+      "type": "string",
+      "description": "ID of the connection this message belongs to"
+    },
+    "from_email": {
+      "type": "string",
+      "description": "Email of the message sender"
+    },
+    "to_email": {
+      "type": "string",
+      "description": "Email of the message recipient"
+    },
+    "content": {
+      "type": "string",
+      "description": "Message text content"
+    },
+    "read": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether the message has been read"
+    }
+  },
+  "required": [
+    "connection_id",
+    "from_email",
+    "to_email",
+    "content"
+  ]
+}

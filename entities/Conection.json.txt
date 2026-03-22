@@ -1,0 +1,44 @@
+{
+  "name": "Connection",
+  "type": "object",
+  "properties": {
+    "from_profile_id": {
+      "type": "string",
+      "description": "Profile ID of the sender"
+    },
+    "to_profile_id": {
+      "type": "string",
+      "description": "Profile ID of the receiver"
+    },
+    "from_email": {
+      "type": "string",
+      "description": "Email of the sender"
+    },
+    "to_email": {
+      "type": "string",
+      "description": "Email of the receiver"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "accepted",
+        "declined"
+      ],
+      "default": "pending"
+    },
+    "message": {
+      "type": "string",
+      "description": "Introduction message"
+    },
+    "match_score": {
+      "type": "number",
+      "description": "AI-calculated match percentage"
+    }
+  },
+  "required": [
+    "from_profile_id",
+    "to_profile_id",
+    "status"
+  ]
+}
